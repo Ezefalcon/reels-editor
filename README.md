@@ -1,6 +1,11 @@
 # reels-editor
 
-Skill de edición de **Instagram Reels** pensada para que cualquier persona —sin conocimientos técnicos— pueda editar sus videos y redactar sus textos de Instagram desde **Antigravity** (o Claude Code) con un flujo simple, guiado y consistente con su marca.
+Skill orquestadora para editar **Instagram Reels** pensada para usuarios sin conocimientos técnicos desde **Antigravity** (o Claude Code).
+
+> **Transparencia y créditos:** este repositorio **no reinventa ni reemplaza** los motores de edición ni las skills de estrategia de Instagram. Es una capa liviana de flujo de trabajo (en español simple, con control de marca y en 2 pasos) que **combina y orquesta skills open-source creadas por terceros**:
+> - **HyperFrames** (motor de edición y render de video) — https://github.com/heygen-com/hyperframes
+> - **instagram-agent-skill** (hooks, guiones, captions y humanizer de Instagram) — https://github.com/Jakeschincariol/instagram-agent-skill
+> - **Opcional bajo demanda — `/brag`** (videos estilo lanzamiento / muestra de web)
 
 ---
 

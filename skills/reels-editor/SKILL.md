@@ -11,7 +11,7 @@ description: >-
 
 # Reels Editor — Flujo adaptativo de edición para Instagram
 
-Esta skill convierte videos crudos en Instagram Reels listos para publicar, manteniendo siempre la identidad visual de la marca y guiando al usuario en español simple.
+Esta skill es una **capa orquestadora** que combina skills existentes (**HyperFrames** para edición/render y **`instagram-agent-skill`** para ganchos y copies de Instagram, más **`/brag`** opcional bajo demanda) dentro de un flujo simple en 2 pasos orientado a usuarios no técnicos, asegurando siempre la identidad visual de la marca.
 
 ## Reglas innegociables
 
