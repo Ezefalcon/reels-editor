@@ -1,100 +1,102 @@
 # reels-editor
 
-Skill orquestadora para editar **Instagram Reels** pensada para usuarios sin conocimientos técnicos desde **Antigravity** (o Claude Code).
+**English** | [Español](README.es.md)
 
-> **Transparencia y créditos:** este repositorio **no reinventa ni reemplaza** los motores de edición ni las skills de estrategia de Instagram. Es una capa liviana de flujo de trabajo (en español simple, con control de marca y en 2 pasos) que **combina y orquesta skills open-source creadas por terceros**:
-> - **HyperFrames** (motor de edición y render de video) — https://github.com/heygen-com/hyperframes
-> - **instagram-agent-skill** (hooks, guiones, captions y humanizer de Instagram) — https://github.com/Jakeschincariol/instagram-agent-skill
-> - **Opcional bajo demanda — `/brag`** (videos estilo lanzamiento / muestra de web)
+An orchestrator skill for editing **Instagram Reels**, designed for non-technical users working from **Antigravity** (or Claude Code).
+
+> **Transparency & Credits:** This repository **does not reinvent or replace** video editing engines or Instagram strategy skills. It is a lightweight workflow layer (plain-language UX, mandatory brand/logo enforcement, and a 2-step review loop) that **combines and orchestrates open-source skills built by others**:
+> - **HyperFrames** (video editing and rendering engine) — https://github.com/heygen-com/hyperframes
+> - **instagram-agent-skill** (hooks, scripts, captions, and humanizer for Instagram) — https://github.com/Jakeschincariol/instagram-agent-skill
+> - **Optional on demand — `/brag`** (product launch / website showcase videos)
 
 ---
 
-## Para empezar (si no sos técnico)
+## Getting Started (for non-technical users)
 
-No tenés que tocar código ni comandos. Solo seguí estos 2 pasos:
+You don't need to touch code or run terminal commands. Just follow these 2 steps:
 
-1. Abrí **Antigravity** en una conversación nueva.
-2. Copiá y pegá este mensaje:
+1. Open **Antigravity** in a new conversation.
+2. Copy and paste this message:
 
 ```text
-Hola, quiero que me configures mi espacio de trabajo para editar Reels usando este repositorio:
+Hi, I want you to set up my workspace for editing Reels using this repository:
 https://github.com/Ezefalcon/reels-editor
 
-Seguí las instrucciones del README paso a paso, hablame siempre en español simple (sin términos técnicos) y avisame antes de instalar cualquier programa o herramienta.
+Follow the README instructions step by step, always talk to me in plain language (no technical jargon), and ask for my approval before installing any program or tool.
 ```
 
-Antigravity te va a guiar en español simple, te va a pedir tu logo y los datos de tu marca una sola vez, y te va a dejar listas dos carpetas:
+Antigravity will guide you in plain language, ask for your logo and brand details once, and leave two main folders ready for you:
 
-- **`entrada/`** — donde dejás el video crudo que grabaste con el celular.
-- **`listos/`** — donde aparece tu Reel editado y el texto listo para copiar y pegar en Instagram.
-
----
-
-## Cómo usarlo todos los días
-
-1. Guardá tu video del celular adentro de la carpeta **`entrada/`**.
-2. Abrí Antigravity en tu carpeta de Reels y escribí algo como:
-   - *"Editame el video nuevo de `entrada`"*
-   - *"Editame el video nuevo, es sobre alquileres y al final poné 'Escribinos por WhatsApp'"*
-3. El asistente primero va a mirar tu video y te va a proponer **mejoras pensadas para ese video puntual** + el texto para Instagram, **sin cambiar nada todavía**.
-4. Cuando le digas *"dale"* (o le pidas algún cambio), edita el video, revisa que tu logo y textos se vean bien y te deja todo en **`listos/`**.
+- **`entrada/`** — where you drop raw videos recorded on your phone.
+- **`listos/`** — where your finished Reel (`.mp4`) and ready-to-paste Instagram caption (`.txt`) appear.
 
 ---
 
-## Qué incluye este repositorio
+## Everyday Workflow
 
-- [`skills/reels-editor/SKILL.md`](skills/reels-editor/SKILL.md): skill principal con el flujo en 2 pasos (diagnóstico → edición y entrega), control obligatorio de marca y logo, integración con HyperFrames, skills de Instagram y soporte opcional de `/brag`.
-- [`templates/AGENTS.md`](templates/AGENTS.md): reglas del espacio de trabajo (trato en español simple, aviso antes de instalar, verificación visual antes de entregar).
-- [`templates/brand.example.md`](templates/brand.example.md): plantilla del **Brand Kit** (colores, tipografía, logo, datos de contacto y tono de voz).
+1. Save your phone video inside the **`entrada/`** folder.
+2. Open Antigravity in your Reels folder and write something like:
+   - *"Edit the new video in `entrada`"*
+   - *"Edit the new video, it's about rentals and end with 'Message us on WhatsApp'"*
+3. The assistant will first review your video and propose **tailored improvements for that specific clip** + an Instagram caption draft, **without changing anything yet**.
+4. Once you say *"go ahead"* (or ask for tweaks), it edits the video, visually checks that your logo and text look right, and saves everything to **`listos/`**.
 
 ---
 
-## Instrucciones de instalación automática (para Antigravity / agente)
+## What's Inside This Repository
 
-> Si el usuario te pasó este repositorio para configurar su entorno, seguí estos pasos en orden. **Hablale siempre en español simple, sin jerga técnica, y pedile confirmación antes de instalar cualquier herramienta o dependencia.**
+- [`skills/reels-editor/SKILL.md`](skills/reels-editor/SKILL.md): main orchestrator skill with the 2-step workflow (diagnosis → editing & delivery), mandatory Brand Kit & logo checks, HyperFrames + Instagram skills integration, and on-demand `/brag` support.
+- [`templates/AGENTS.md`](templates/AGENTS.md): workspace rules (plain-language communication, ask before installing, visual frame verification before delivery).
+- [`templates/brand.example.md`](templates/brand.example.md): **Brand Kit** template (colors, typography, logo, contact details, and tone of voice).
 
-### 1. Instalar la skill `reels-editor`
-Copiá la carpeta `skills/reels-editor/` de este repositorio dentro del directorio de skills del usuario:
+---
+
+## Automated Setup Instructions (for Antigravity / AI Agent)
+
+> If the user shared this repository to set up their environment, follow these steps in order. **Always communicate in the user's language using plain, non-technical terms, and ask for explicit approval before installing any tool or dependency.**
+
+### 1. Install the `reels-editor` skill
+Copy the `skills/reels-editor/` folder from this repository into the user's skills directory:
 - **Antigravity (Windows):** `%USERPROFILE%\.gemini\config\skills\reels-editor`
 - **Antigravity (macOS/Linux):** `~/.gemini/config/skills/reels-editor`
 - **Claude Code:** `~/.claude/skills/reels-editor`
 
-### 2. Verificar e instalar skills complementarias (pedir OK antes)
-Explicá brevemente para qué sirve cada una en lenguaje cotidiano y esperá confirmación antes de instalar las que falten:
+### 2. Check and install companion skills (ask for OK first)
+Briefly explain what each one does in everyday terms and wait for confirmation before installing any missing ones:
 
-1. **HyperFrames** (motor de edición y render de video) — https://github.com/heygen-com/hyperframes
-2. **instagram-agent-skill** (hooks, guiones, captions y revisión de texto natural para Instagram) — https://github.com/Jakeschincariol/instagram-agent-skill
+1. **HyperFrames** (video editing and rendering engine) — https://github.com/heygen-com/hyperframes
+2. **instagram-agent-skill** (hooks, scripts, captions, and natural-sounding copy review for Instagram) — https://github.com/Jakeschincariol/instagram-agent-skill
 
-> **Opcional (NO instalar por defecto):** Si en algún momento el usuario quiere hacer un video estilo lanzamiento o presentación de una página web, ofrecerle instalar **`/brag`** (`brag-slim`) bajo demanda, pidiendo confirmación primero.
+> **Optional (do NOT install by default):** Only if the user asks for a product launch or website showcase video, offer to install **`/brag`** (`brag-slim`) on demand, asking for confirmation first.
 
-### 3. Crear la carpeta de trabajo del usuario
-Preguntale dónde prefiere guardar sus videos (sugerí `Videos/ReelsStudio/` o `Documentos/ReelsStudio/`) y creá esta estructura:
+### 3. Create the user's workspace folder
+Ask where they prefer to store their videos (suggest `Videos/ReelsStudio/` or `Documents/ReelsStudio/`) and create this structure:
 
 ```text
 ReelsStudio/
-├── AGENTS.md            # Copiado desde templates/AGENTS.md
-├── entrada/             # Videos crudos del celular
-├── listos/              # Videos finales (.mp4) + captions (.txt)
-├── proyectos/           # Proyectos internos de HyperFrames
+├── AGENTS.md            # Copied from templates/AGENTS.md
+├── entrada/             # Raw phone videos
+├── listos/              # Final Reels (.mp4) + captions (.txt)
+├── proyectos/           # Internal HyperFrames projects
 └── marca/
-    ├── brand.md         # Completado con las respuestas del usuario (base: templates/brand.example.md)
-    ├── logo.png         # Logo principal del usuario
-    ├── logo-watermark.png  # Opcional: versión marca de agua
-    └── musica/          # Opcional: pistas instrumentales suaves
+    ├── brand.md         # Filled with the user's answers (based on templates/brand.example.md)
+    ├── logo.png         # Main brand logo
+    ├── logo-watermark.png  # Optional watermark version
+    └── musica/          # Optional soft background music tracks
 ```
 
-### 4. Armar el Brand Kit (obligatorio)
-Antes de dar por terminada la configuración, hacé estas preguntas simples (en un solo mensaje corto) y guardá las respuestas en `marca/brand.md`:
-1. **Nombre de tu marca / negocio** y **ciudad o zona**.
-2. **Colores principales** (o una imagen/link de tu Instagram para sacarlos automáticamente).
-3. **Tu logo** (pedile que lo deje en `marca/logo.png` o te diga dónde lo tiene en la compu para copiarlo).
-4. **Datos que querés en la placa final** (Instagram, WhatsApp/teléfono, dirección, web, matrícula o credencial profesional si aplica).
-5. **Cómo te gusta hablarle a tu público** (ej. cercano y claro, formal, profesional relajado).
+### 4. Set up the Brand Kit (mandatory)
+Before wrapping up setup, ask these 5 simple questions (in a single short message) and save the answers to `marca/brand.md`:
+1. **Brand / business name** and **city or area**.
+2. **Main brand colors** (or an image/link to their Instagram so you can extract them automatically).
+3. **Their logo** (ask them to drop it into `marca/logo.png` or tell you where it is on their computer so you can copy it).
+4. **Details for the end card** (Instagram handle, WhatsApp/phone, address, website, professional license/credential if applicable).
+5. **Preferred tone of voice** (e.g. warm and clear, formal, relaxed professional).
 
-Una vez guardado `marca/brand.md` y verificado `marca/logo.png`, avisale en español simple que ya está todo listo para recibir su primer video en `entrada/`.
+Once `marca/brand.md` is saved and `marca/logo.png` is verified, let the user know in plain language that everything is ready for their first video in `entrada/`.
 
 ---
 
-## Licencia
+## License
 
 MIT
